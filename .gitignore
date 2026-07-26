@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# Cached experiment data is regenerable; keep figures, not the raw npz.
+reports/data/*.npz
